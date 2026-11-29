@@ -1,0 +1,12 @@
+Freelysta design tokens
+Copyright 2026 AINOR
+
+This product includes design tokens (colour, type, spacing, radius and motion
+values) originally created for the Freelysta apps and website.
+
+The files in brand/ (the Freelysta mark, the app icon and the mascot) are NOT
+covered by the Apache License. See brand/LICENSE.md.
+
+Fonts are not distributed with this package. The sans-serif stack names Hanken
+Grotesk (SIL Open Font License 1.1), Inter (SIL OFL 1.1) and JetBrains Mono
+(SIL OFL 1.1); load them yourself if you want them.

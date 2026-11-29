@@ -1,0 +1,26 @@
+{
+  "name": "@freelysta/design-tokens",
+  "version": "0.1.0",
+  "description": "Colour, type, spacing, radius and motion tokens from Freelysta, as CSS variables and a React Native theme.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myainor/freelysta-design.git"
+  },
+  "homepage": "https://github.com/myainor/freelysta-design",
+  "bugs": "https://github.com/myainor/freelysta-design/issues",
+  "keywords": ["design-tokens", "design-system", "css-variables", "react-native", "theme", "dark-mode", "freelysta"],
+  "files": ["dist", "tokens", "LICENSE", "NOTICE", "TRADEMARK.md"],
+  "exports": {
+    "./css": "./dist/freelysta-tokens.css",
+    "./theme": "./dist/theme.ts",
+    "./tokens.json": "./dist/tokens.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {"node": ">=20"}
+}
